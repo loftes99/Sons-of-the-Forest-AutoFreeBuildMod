@@ -1,0 +1,7 @@
+{
+  "Id": "AutoFreeBuildMod",
+  "Name": "AutoFreeBuild",
+  "Author": "Loftes",
+  "Version": "1.0.0",
+  "Description": "Removes the collision-based build placement restriction so structures can be placed anywhere. Toggle with F6. NOTE: I AM NOT A PROGRAMMER - I wanted this personally as a basic plugin and generated it using AI tools, i take no credit for making this."
+}
